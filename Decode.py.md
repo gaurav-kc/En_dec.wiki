@@ -1,0 +1,3 @@
+This component identifies and converts chunks into original files. The stages followed while encoding, are performed in a reverse manner while decoding. First, all the data from chunks is combined to form a big blob. Then the header is decoded to get the meta information like number of files, decrpytion key, is it password protected and if yes, hash of the password, and so on. Then, the data is read for every file, decrypted and then decoded to recover the original file from it.
+
+![flowchart for decode](https://i.ibb.co/17XPy8X/Endec-decode.png)
