@@ -4,6 +4,7 @@
 - [ ] TODO implement this in flask as a web framework
 - [ ] TODO make a GUI based executable for windows (which can be executed on windows like .exe)
 - [ ] TODO make it possible for user to choose (command line or GUI) to get only specific files from chunks
+- [ ] TODO use different encryption schemes
 - [ ] TODO add chunks directly to google drive 
 - [ ] TODO think upon compression algorithms for different formats. Use auto encoders or something to compress images 
 - [ ] TODO have an option for more robust process (say by including some metadata or recovery mechanisms). Think upon what if a chunk is missing, can we still recover?
