@@ -6,6 +6,6 @@
 - [ ] TODO make it possible for user to choose (command line or GUI) to get only specific files from chunks
 - [ ] TODO use different encryption schemes
 - [ ] TODO add chunks directly to google drive 
-- [ ] TODO think upon compression algorithms for different formats. Use auto encoders or something to compress images 
+- [ ] TODO explore compression algorithms and use them to compress files if required.  
 - [ ] TODO have an option for more robust process (say by including some metadata or recovery mechanisms). Think upon what if a chunk is missing, can we still recover?
 - [ ] TODO maybe add a flag to destroy all chunks if password attempts are exceeded 
