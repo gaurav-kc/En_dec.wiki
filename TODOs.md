@@ -2,7 +2,8 @@
 - [x] TODO consider specific categories of files 
 - [ ] TODO handle directory inside directory
 - [ ] TODO implement this in flask as a web framework
-- [ ] TODO make a GUI based executable for windows (which can be executed on windows like .exe)
+- [ ] TODO create a GUI for this tool
+- [ ] TODO make a build process to create executable for windows (which can be executed on windows like .exe)
 - [ ] TODO make it possible for user to choose (command line or GUI) to get only specific files from chunks
 - [ ] TODO use different encryption schemes
 - [ ] TODO add chunks directly to google drive 
